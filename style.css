@@ -1,0 +1,82 @@
+/* Fondo */
+body {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle at top, #0f2027, #203a43, #000);
+  font-family: Arial, sans-serif;
+}
+
+/* Card */
+.gamer-card {
+  width: 260px;
+  background: rgba(0, 0, 0, 0.9);
+  border-radius: 20px;
+  border: 1px solid rgba(0, 242, 254, 0.4);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 15px rgba(0, 242, 254, 0.3);
+  transition: 0.4s;
+}
+
+.gamer-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 0 25px #00f2fe, 0 0 60px #00f2fe;
+}
+
+/* Imagen */
+.img-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: -60px;
+}
+
+.img-wrapper img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #00f2fe;
+  box-shadow: 0 0 15px #00f2fe;
+}
+
+/* Texto */
+.name {
+  color: #00f2fe;
+  margin-top: 10px;
+  text-shadow: 0 0 10px #00f2fe;
+}
+
+.role {
+  color: #9be7ff;
+  margin-bottom: 10px;
+}
+
+.desc {
+  color: #ccc;
+  font-size: 14px;
+}
+
+
+.socials {
+  margin-top: 15px;
+}
+
+.socials a {
+  display: inline-block;
+  margin: 5px;
+  width: 55px;      
+  height: 55px;     
+  line-height: 55px;
+  border-radius: 12px;
+  background: #111;
+  color: #00f2fe;
+  border: 1px solid #00f2fe;
+  font-size: 22px; 
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  background: #00f2fe;
+  color: #000;
+  box-shadow: 0 0 15px #00f2fe;
+  transform: scale(1.1);
+}
